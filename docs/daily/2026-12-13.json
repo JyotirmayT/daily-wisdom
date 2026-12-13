@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T05:44:45.113Z",
+  "quotes": [
+    {
+      "id": "2026-12-13-health-0",
+      "date": "2026-12-13",
+      "theme": "health",
+      "author": "Marie Curie",
+      "authorRole": "Physicist and Chemist",
+      "authorImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Marie_Curie_c._1920s.jpg/330px-Marie_Curie_c._1920s.jpg",
+      "quote": "Nothing in life is to be feared, it is only to be understood. Now is the time to understand more, so that we may fear less.",
+      "meaning": "Physical health anxieties often stem from the unknown and a lack of understanding about how our bodies function. By actively learning about our health rather than avoiding symptoms or medical facts, we replace paralyzing worry with informed confidence.",
+      "application": "1. Research one specific health metric or symptom you have been wondering about using a trusted medical resource.\n2. Schedule a routine preventative screening or check-up that you may have been putting off.\n3. Write down a current health worry and list two factual steps you can take to address it.",
+      "mood": "calm",
+      "imageUrl": "https://images.unsplash.com/photo-1708274790827-9c7078f104d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTYxNDk3fDB8MXxzZWFyY2h8MTB8fGNhbG0lMjBtaXN0eSUyMGxha2UlMjB0d2lsaWdodCUyMG1pbmltYWwlMjBsYW5kc2NhcGV8ZW58MXwxfHx8MTc5NzE0MDY2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Nik on Unsplash",
+      "sourceUrl": "https://en.wikiquote.org/wiki/Marie_Curie"
+    },
+    {
+      "id": "2026-12-13-courage-1",
+      "date": "2026-12-13",
+      "theme": "courage",
+      "author": "Swami Vivekananda",
+      "authorRole": "Indian Hindu monk and philosopher",
+      "authorImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Swami_Vivekananda-1893-09-signed.jpg/330px-Swami_Vivekananda-1893-09-signed.jpg",
+      "quote": "The greatest sin is to think yourself weak.",
+      "meaning": "This insight suggests that self-doubt and fear are the true obstacles to human potential, far more damaging than external opposition. By recognizing your inherent strength, you shed the mental limitations that hold you back from living fully and courageously.",
+      "application": "1. Identify one self-limiting belief you hold about your abilities and consciously challenge it with evidence of past successes.\n2. Stand tall and speak with conviction during a daily conversation or meeting where you might normally hesitate.\n3. Pause when facing a difficult task today to remind yourself that you possess the inner capacity to handle it.",
+      "mood": "energetic",
+      "imageUrl": "https://images.unsplash.com/photo-1783159649947-bbe17ccc12fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTYxNDk3fDB8MXxzZWFyY2h8M3x8Z29sZGVuJTIwc3VucmlzZSUyMG1vdW50YWluJTIwcmlkZ2UlMjB3YXJtJTIwbGlnaHR8ZW58MXwxfHx8MTc5NzE0MDU3OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Rafael Peier on Unsplash",
+      "sourceUrl": "https://en.wikiquote.org/wiki/Swami_Vivekananda"
+    },
+    {
+      "id": "2026-12-13-money-2",
+      "date": "2026-12-13",
+      "theme": "money",
+      "author": "Ralph Waldo Emerson",
+      "authorRole": "American essayist and philosopher",
+      "authorImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Ralph_Waldo_Emerson_by_Josiah_Johnson_Hawes_1857.jpg/330px-Ralph_Waldo_Emerson_by_Josiah_Johnson_Hawes_1857.jpg",
+      "quote": "Money often costs too much.",
+      "meaning": "This concise observation reminds us that the pursuit of wealth frequently demands sacrifices that outweigh its material benefits, such as our time, peace of mind, and personal integrity. True value cannot be measured solely in currency, as financial gains often come with hidden emotional or moral costs.",
+      "application": "1. Audit a recent non-essential purchase to evaluate if the hours worked to earn that money were truly worth the item gained.\n2. Identify one boundary between your professional life and personal time to protect your peace from being traded too cheaply.\n3. Reflect on your current financial goals to ensure they serve your core values rather than merely chasing status.",
+      "mood": "grounded",
+      "imageUrl": "https://images.unsplash.com/photo-1629106279285-a56fded8cda8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTYxNDk3fDB8MXxzZWFyY2h8NHx8cGVhY2VmdWwlMjBmb3Jlc3QlMjBtaXN0JTIwbmF0dXJlJTIwbWluaW1hbHxlbnwxfDF8fHwxNzk3MTQwNTcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Vita Maksymets on Unsplash",
+      "sourceUrl": "https://en.wikiquote.org/wiki/Ralph_Waldo_Emerson"
+    },
+    {
+      "id": "2026-12-13-purpose-3",
+      "date": "2026-12-13",
+      "theme": "purpose",
+      "author": "A. P. J. Abdul Kalam",
+      "authorRole": "Indian Aerospace Scientist and 11th President of India",
+      "authorImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/A._P._J._Abdul_Kalam.jpg/330px-A._P._J._Abdul_Kalam.jpg",
+      "quote": "You have to dream before your dreams can come true.",
+      "meaning": "True purpose begins with the conscious act of envisioning your future. Without an internal target or aspiration to guide your efforts, your daily actions lack direction and potential. Dreaming serves as the mental blueprint that precedes all meaningful achievement.",
+      "application": "1. Dedicate ten uninterrupted minutes to write down three bold goals you want to accomplish in the next five years.\n2. Review your current daily routines and identify one habit that actively moves you closer to your primary aspiration.\n3. Share your vision with a trusted friend or mentor who can hold you accountable to your stated objectives.",
+      "mood": "hopeful",
+      "imageUrl": "https://images.unsplash.com/photo-1625171515821-1870deb2743b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTYxNDk3fDB8MXxzZWFyY2h8NXx8c29mdCUyMHN1bnJpc2UlMjBza3klMjBjbG91ZHMlMjBtaW5pbWFsfGVufDF8MXx8fDE3OTcxNDA2Nzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Justin on Unsplash",
+      "sourceUrl": "https://en.wikiquote.org/wiki/A._P._J._Abdul_Kalam"
+    },
+    {
+      "id": "2026-12-13-gratitude-4",
+      "date": "2026-12-13",
+      "theme": "gratitude",
+      "author": "Marcus Aurelius",
+      "authorRole": "Roman Emperor and Stoic Philosopher",
+      "authorImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/MSR-ra-61-b-1-DM.jpg/330px-MSR-ra-61-b-1-DM.jpg",
+      "quote": "When you arise in the morning think of what a privilege it is to be alive, to think, to enjoy, to love.",
+      "meaning": "This insight shifts our perspective from viewing daily existence as a burden to recognizing it as an extraordinary gift. By intentionally acknowledging the simple capacities of consciousness, perception, and affection at the start of the day, we ground ourselves in deep appreciation.",
+      "application": "1. Pause for one minute upon waking to mentally list three simple aspects of your life you often take for granted.\n2. Express sincere verbal appreciation to someone who helps you during the day.\n3. Take a brief moment during a routine task to consciously notice and enjoy the sensory experience.",
+      "mood": "serene",
+      "imageUrl": "https://images.unsplash.com/photo-1767733008838-6e3f6b9ba0c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTYxNDk3fDB8MXxzZWFyY2h8M3x8c2VyZW5lJTIwbW9ybmluZyUyMGZvZyUyMG1vdW50YWlucyUyMG1pbmltYWx8ZW58MXwxfHx8MTc5NzE0MDY4NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Danny Rienecker on Unsplash",
+      "sourceUrl": "https://en.wikiquote.org/wiki/Marcus_Aurelius"
+    }
+  ]
+}

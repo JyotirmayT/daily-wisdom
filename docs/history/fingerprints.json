@@ -1,0 +1,76 @@
+{
+  "fingerprints": [
+    {
+      "hash": "7dc5ad5c121017cc06869e61ee9dce1003235e69d40aa07e9b4f46938cd5731f",
+      "author": "Marie Curie",
+      "authorNormalized": "marie curie",
+      "quoteNormalized": "nothing in life is to be feared it is only to be understood now is the time to understand more so that we may fear less",
+      "quoteSnippet": "Nothing in life is to be feared, it is only to be understood. Now is the time to understand more, so that we may fear le",
+      "date": "2026-12-13",
+      "createdAt": "2026-12-13T05:44:22.834Z"
+    },
+    {
+      "hash": "49e5a629c1f31a3884d45fc6ea397ed0588d4163d641e983d441590d8f19c69c",
+      "author": "Swami Vivekananda",
+      "authorNormalized": "vivekananda",
+      "quoteNormalized": "the greatest sin is to think yourself weak",
+      "quoteSnippet": "The greatest sin is to think yourself weak.",
+      "date": "2026-12-13",
+      "createdAt": "2026-12-13T05:44:24.502Z"
+    },
+    {
+      "hash": "b73369866a3bd4f11045993978ff3d29caa6bdef47b98e4f2b2418f3b6a7658e",
+      "author": "Ralph Waldo Emerson",
+      "authorNormalized": "ralph waldo emerson",
+      "quoteNormalized": "money often costs too much",
+      "quoteSnippet": "Money often costs too much.",
+      "date": "2026-12-13",
+      "createdAt": "2026-12-13T05:44:31.251Z"
+    },
+    {
+      "hash": "3560cdfd9a8b09cb4d3ba20c99335a58d92d04f73e2fac5a1ea698feb4232006",
+      "author": "A. P. J. Abdul Kalam",
+      "authorNormalized": "a p j abdul kalam",
+      "quoteNormalized": "you have to dream before your dreams can come true",
+      "quoteSnippet": "You have to dream before your dreams can come true.",
+      "date": "2026-12-13",
+      "createdAt": "2026-12-13T05:44:38.282Z"
+    },
+    {
+      "hash": "fc0cafb7c4214587ce362720196cdd13a4054c60bdebad7694337e8ef785e056",
+      "author": "Marcus Aurelius",
+      "authorNormalized": "marcus aurelius",
+      "quoteNormalized": "when you arise in the morning think of what a privilege it is to be alive to think to enjoy to love",
+      "quoteSnippet": "When you arise in the morning think of what a privilege it is to be alive, to think, to enjoy, to love.",
+      "date": "2026-12-13",
+      "createdAt": "2026-12-13T05:44:45.113Z"
+    }
+  ],
+  "recent": [
+    {
+      "date": "2026-12-13",
+      "author": "Marie Curie",
+      "quote": "Nothing in life is to be feared, it is only to be understood. Now is the time to understand more, so that we may fear less."
+    },
+    {
+      "date": "2026-12-13",
+      "author": "Swami Vivekananda",
+      "quote": "The greatest sin is to think yourself weak."
+    },
+    {
+      "date": "2026-12-13",
+      "author": "Ralph Waldo Emerson",
+      "quote": "Money often costs too much."
+    },
+    {
+      "date": "2026-12-13",
+      "author": "A. P. J. Abdul Kalam",
+      "quote": "You have to dream before your dreams can come true."
+    },
+    {
+      "date": "2026-12-13",
+      "author": "Marcus Aurelius",
+      "quote": "When you arise in the morning think of what a privilege it is to be alive, to think, to enjoy, to love."
+    }
+  ]
+}

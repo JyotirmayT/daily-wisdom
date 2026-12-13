@@ -1,0 +1,61 @@
+name: Daily Wisdom Free Quote Generator
+
+on:
+  schedule:
+    # 00:05 Asia/Kolkata (IST = UTC+5:30) == 18:35 UTC
+    - cron: '35 18 * * *'
+  workflow_dispatch:
+    inputs:
+      date:
+        description: 'Optional YYYY-MM-DD date (defaults to today in Asia/Kolkata)'
+        required: false
+        type: string
+      force:
+        description: 'Overwrite existing quotes for this date (true/false)'
+        required: false
+        default: 'false'
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: functions/package-lock.json
+
+      - name: Install backend dependencies & build
+        working-directory: functions
+        run: |
+          npm ci
+          npm run build
+
+      - name: Generate and verify 5 daily quotes
+        working-directory: functions
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
+          TARGET_DATE: ${{ github.event.inputs.date }}
+          FORCE: ${{ github.event.inputs.force }}
+        run: node lib/freeCli.js
+
+      - name: Commit updated daily quotes feed
+        run: |
+          git config user.name "daily-wisdom-bot"
+          git config user.email "daily-wisdom-bot@users.noreply.github.com"
+          git add docs/daily docs/history
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: update daily wisdom quotes"
+            git push
+          fi
