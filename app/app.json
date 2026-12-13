@@ -19,6 +19,9 @@
       "buildNumber": "1",
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false
+      },
+      "runtimeVersion": {
+        "policy": "appVersion"
       }
     },
     "plugins": [
@@ -44,7 +47,21 @@
       "typedRoutes": true
     },
     "extra": {
-      "apiBaseUrl": ""
-    }
+      "apiBaseUrl": "https://jyotirmayt.github.io/daily-wisdom",
+      "router": {
+        "root": "./src/app",
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "ea5183bb-2f32-4879-bf54-fa2eede302e6"
+      }
+    },
+    "owner": "tyytttr",
+    "updates": {
+      "url": "https://u.expo.dev/ea5183bb-2f32-4879-bf54-fa2eede302e6"
+    },
+    "android": {}
   }
 }
