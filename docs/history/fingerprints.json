@@ -44,6 +44,51 @@
       "quoteSnippet": "When you arise in the morning think of what a privilege it is to be alive, to think, to enjoy, to love.",
       "date": "2026-12-13",
       "createdAt": "2026-12-13T05:44:45.113Z"
+    },
+    {
+      "hash": "09063fb5ef77b1f8cdd4b93c0ae01463ccb9413742576032d760e7a4abd8e857",
+      "author": "Seneca the Younger",
+      "authorNormalized": "seneca the younger",
+      "quoteNormalized": "life is long if you know how to use it",
+      "quoteSnippet": "Life is long, if you know how to use it.",
+      "date": "2026-12-14",
+      "createdAt": "2026-12-14T08:13:34.930Z"
+    },
+    {
+      "hash": "2a9e07caef76c9ce02fcb8440988c213f899a1ec72c62d4a502417c7a17dcb10",
+      "author": "Mahatma Gandhi",
+      "authorNormalized": "gandhi",
+      "quoteNormalized": "the best way to find yourself is to lose yourself in the service of others",
+      "quoteSnippet": "The best way to find yourself is to lose yourself in the service of others.",
+      "date": "2026-12-14",
+      "createdAt": "2026-12-14T08:13:37.653Z"
+    },
+    {
+      "hash": "11962e768be2d00c1af0e28a281c4cfc77a255bf61760ca9a5b6ec71e68986b8",
+      "author": "Helen Keller",
+      "authorNormalized": "helen keller",
+      "quoteNormalized": "alone we can do so little together we can do so much",
+      "quoteSnippet": "Alone we can do so little; together we can do so much.",
+      "date": "2026-12-14",
+      "createdAt": "2026-12-14T08:13:38.823Z"
+    },
+    {
+      "hash": "adbab2b3f082317519cd2c22f19381bb07b49e6a56071a93a63561bfa8849663",
+      "author": "Rabindranath Tagore",
+      "authorNormalized": "rabindranath tagore",
+      "quoteNormalized": "the butterfly counts not months but moments and has time enough",
+      "quoteSnippet": "The butterfly counts not months but moments, and has time enough.",
+      "date": "2026-12-14",
+      "createdAt": "2026-12-14T08:13:40.564Z"
+    },
+    {
+      "hash": "b8dfcb5379ea25505c8f016292c0570276a9dde0d65990243c9e6ede56dc8877",
+      "author": "Henry David Thoreau",
+      "authorNormalized": "henry david thoreau",
+      "quoteNormalized": "the cost of a thing is the amount of what i will call life which is required to be exchanged for it immediately or in the long run",
+      "quoteSnippet": "The cost of a thing is the amount of what I will call life which is required to be exchanged for it, immediately or in t",
+      "date": "2026-12-14",
+      "createdAt": "2026-12-14T08:13:45.317Z"
     }
   ],
   "recent": [
@@ -71,6 +116,31 @@
       "date": "2026-12-13",
       "author": "Marcus Aurelius",
       "quote": "When you arise in the morning think of what a privilege it is to be alive, to think, to enjoy, to love."
+    },
+    {
+      "date": "2026-12-14",
+      "author": "Seneca the Younger",
+      "quote": "Life is long, if you know how to use it."
+    },
+    {
+      "date": "2026-12-14",
+      "author": "Mahatma Gandhi",
+      "quote": "The best way to find yourself is to lose yourself in the service of others."
+    },
+    {
+      "date": "2026-12-14",
+      "author": "Helen Keller",
+      "quote": "Alone we can do so little; together we can do so much."
+    },
+    {
+      "date": "2026-12-14",
+      "author": "Rabindranath Tagore",
+      "quote": "The butterfly counts not months but moments, and has time enough."
+    },
+    {
+      "date": "2026-12-14",
+      "author": "Henry David Thoreau",
+      "quote": "The cost of a thing is the amount of what I will call life which is required to be exchanged for it, immediately or in the long run."
     }
   ]
 }
