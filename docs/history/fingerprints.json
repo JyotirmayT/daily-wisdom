@@ -89,6 +89,51 @@
       "quoteSnippet": "The cost of a thing is the amount of what I will call life which is required to be exchanged for it, immediately or in t",
       "date": "2026-12-14",
       "createdAt": "2026-12-14T08:13:45.317Z"
+    },
+    {
+      "hash": "52859f1b8d819e5449aab2dea63875570d8882d9303c3b7e26187caea1cc3143",
+      "author": "Albert Einstein",
+      "authorNormalized": "albert einstein",
+      "quoteNormalized": "life is like riding a bicycle to keep your balance you must keep moving",
+      "quoteSnippet": "Life is like riding a bicycle. To keep your balance, you must keep moving.",
+      "date": "2026-12-15",
+      "createdAt": "2026-12-15T14:22:30.674Z"
+    },
+    {
+      "hash": "366afeabc3a27f689e2c02a980e22695b758393cf4980f6e9081b574e6439542",
+      "author": "A. P. J. Abdul Kalam",
+      "authorNormalized": "a p j abdul kalam",
+      "quoteNormalized": "dream dream dream dreams transform into thoughts and thoughts result in action",
+      "quoteSnippet": "Dream, dream, dream. Dreams transform into thoughts and thoughts result in action.",
+      "date": "2026-12-15",
+      "createdAt": "2026-12-15T14:22:32.324Z"
+    },
+    {
+      "hash": "ff2da34726d06c59dac3c46888963691c67af6fbc6d733b0249af8615b6d6ac9",
+      "author": "Confucius",
+      "authorNormalized": "confucius",
+      "quoteNormalized": "to see what is right and not do it is want of courage",
+      "quoteSnippet": "To see what is right and not do it is want of courage.",
+      "date": "2026-12-15",
+      "createdAt": "2026-12-15T14:22:36.749Z"
+    },
+    {
+      "hash": "f40bf84c0243ead36049128b69d1499b3dae2d8bf60f50ce2193a1da5644eb07",
+      "author": "Sri Aurobindo",
+      "authorNormalized": "aurobindo",
+      "quoteNormalized": "our ideal is a new birth of humanity into a higher and wider consciousness",
+      "quoteSnippet": "Our ideal is a new birth of humanity into a higher and wider consciousness.",
+      "date": "2026-12-15",
+      "createdAt": "2026-12-15T14:25:49.032Z"
+    },
+    {
+      "hash": "6f813e3a04666fb11763cd1b8b8d4a5d08dd387e188bd6efd4d301cee6fe8483",
+      "author": "Benjamin Franklin",
+      "authorNormalized": "benjamin franklin",
+      "quoteNormalized": "remember that time is money",
+      "quoteSnippet": "Remember that time is money.",
+      "date": "2026-12-15",
+      "createdAt": "2026-12-15T14:26:00.887Z"
     }
   ],
   "recent": [
@@ -141,6 +186,31 @@
       "date": "2026-12-14",
       "author": "Henry David Thoreau",
       "quote": "The cost of a thing is the amount of what I will call life which is required to be exchanged for it, immediately or in the long run."
+    },
+    {
+      "date": "2026-12-15",
+      "author": "Albert Einstein",
+      "quote": "Life is like riding a bicycle. To keep your balance, you must keep moving."
+    },
+    {
+      "date": "2026-12-15",
+      "author": "A. P. J. Abdul Kalam",
+      "quote": "Dream, dream, dream. Dreams transform into thoughts and thoughts result in action."
+    },
+    {
+      "date": "2026-12-15",
+      "author": "Confucius",
+      "quote": "To see what is right and not do it is want of courage."
+    },
+    {
+      "date": "2026-12-15",
+      "author": "Sri Aurobindo",
+      "quote": "Our ideal is a new birth of humanity into a higher and wider consciousness."
+    },
+    {
+      "date": "2026-12-15",
+      "author": "Benjamin Franklin",
+      "quote": "Remember that time is money."
     }
   ]
 }
