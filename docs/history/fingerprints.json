@@ -134,6 +134,51 @@
       "quoteSnippet": "Remember that time is money.",
       "date": "2026-12-15",
       "createdAt": "2026-12-15T14:26:00.887Z"
+    },
+    {
+      "hash": "7f34ad7978eed90338360e931f565ea373402e45159c3c8c535f37573781ac11",
+      "author": "Eleanor Roosevelt",
+      "authorNormalized": "eleanor roosevelt",
+      "quoteNormalized": "the purpose of life is to live it to taste experience to the utmost to reach out eagerly and without fear for newer and richer experience",
+      "quoteSnippet": "The purpose of life is to live it, to taste experience to the utmost, to reach out eagerly and without fear for newer an",
+      "date": "2026-12-16",
+      "createdAt": "2026-12-16T08:48:16.615Z"
+    },
+    {
+      "hash": "469208caab69525bdeac8e46da7535ebfca1af7c5ade430009393108ef611b01",
+      "author": "Swami Vivekananda",
+      "authorNormalized": "vivekananda",
+      "quoteNormalized": "take up one idea make that one idea your life think of it dream of it live on that idea let the brain muscles nerves every part of your body be full of that idea and just leave every other idea alone this is the way to success",
+      "quoteSnippet": "Take up one idea. Make that one idea your life — think of it, dream of it, live on that idea. Let the brain, muscles, ne",
+      "date": "2026-12-16",
+      "createdAt": "2026-12-16T08:48:24.098Z"
+    },
+    {
+      "hash": "f556eb91872093e5c5e6e7dca70e41f86db166acdc2f738536d2b3fcc3fcf57f",
+      "author": "Rumi",
+      "authorNormalized": "rumi",
+      "quoteNormalized": "the wound is the place where the light enters you",
+      "quoteSnippet": "The wound is the place where the Light enters you.",
+      "date": "2026-12-16",
+      "createdAt": "2026-12-16T08:48:27.348Z"
+    },
+    {
+      "hash": "0a053ee7a523991494f7cec560208cac65bc002b5009a7d9170320d700ec6209",
+      "author": "A. P. J. Abdul Kalam",
+      "authorNormalized": "a p j abdul kalam",
+      "quoteNormalized": "to succeed in your mission you must have single minded devotion to your goal",
+      "quoteSnippet": "To succeed in your mission, you must have single-minded devotion to your goal.",
+      "date": "2026-12-16",
+      "createdAt": "2026-12-16T08:48:45.447Z"
+    },
+    {
+      "hash": "45143b4771510e2c50125b795de3e64577ba934c6e625e105f85699db1f680a9",
+      "author": "Seneca the Younger",
+      "authorNormalized": "seneca the younger",
+      "quoteNormalized": "it is not the man who has too little but the man who craves more that is poor",
+      "quoteSnippet": "It is not the man who has too little, but the man who craves more, that is poor.",
+      "date": "2026-12-16",
+      "createdAt": "2026-12-16T08:48:50.763Z"
     }
   ],
   "recent": [
@@ -211,6 +256,31 @@
       "date": "2026-12-15",
       "author": "Benjamin Franklin",
       "quote": "Remember that time is money."
+    },
+    {
+      "date": "2026-12-16",
+      "author": "Eleanor Roosevelt",
+      "quote": "The purpose of life is to live it, to taste experience to the utmost, to reach out eagerly and without fear for newer and richer experience."
+    },
+    {
+      "date": "2026-12-16",
+      "author": "Swami Vivekananda",
+      "quote": "Take up one idea. Make that one idea your life — think of it, dream of it, live on that idea. Let the brain, muscles, nerves, every part of your body, be full of that idea, and just leave every other idea alone. This is the way to success."
+    },
+    {
+      "date": "2026-12-16",
+      "author": "Rumi",
+      "quote": "The wound is the place where the Light enters you."
+    },
+    {
+      "date": "2026-12-16",
+      "author": "A. P. J. Abdul Kalam",
+      "quote": "To succeed in your mission, you must have single-minded devotion to your goal."
+    },
+    {
+      "date": "2026-12-16",
+      "author": "Seneca the Younger",
+      "quote": "It is not the man who has too little, but the man who craves more, that is poor."
     }
   ]
 }
