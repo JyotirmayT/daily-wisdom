@@ -179,6 +179,51 @@
       "quoteSnippet": "It is not the man who has too little, but the man who craves more, that is poor.",
       "date": "2026-12-16",
       "createdAt": "2026-12-16T08:48:50.763Z"
+    },
+    {
+      "hash": "68489b2aa1b577134f111b7c725af734144d253cefb501f467d17b3db92a7ebe",
+      "author": "Epictetus",
+      "authorNormalized": "epictetus",
+      "quoteNormalized": "first say to yourself what you would be and then do what you have to do",
+      "quoteSnippet": "First say to yourself what you would be; and then do what you have to do.",
+      "date": "2026-12-17",
+      "createdAt": "2026-12-17T00:34:53.436Z"
+    },
+    {
+      "hash": "55d027cd5bdde7ef8f7a23b1989596dd16817a2a9a07de7f2ae17ec8371c8c73",
+      "author": "A. P. J. Abdul Kalam",
+      "authorNormalized": "a p j abdul kalam",
+      "quoteNormalized": "man needs his difficulties because they are necessary to enjoy success",
+      "quoteSnippet": "Man needs his difficulties because they are necessary to enjoy success.",
+      "date": "2026-12-17",
+      "createdAt": "2026-12-17T00:35:00.242Z"
+    },
+    {
+      "hash": "540acbf90e332264bb5bc5856c4940302592965cfbef6b6176ca8b875605416f",
+      "author": "Nelson Mandela",
+      "authorNormalized": "nelson mandela",
+      "quoteNormalized": "to be free is not merely to cast off one s chains but to live in a way that respects and enhances the freedom of others",
+      "quoteSnippet": "To be free is not merely to cast off one's chains, but to live in a way that respects and enhances the freedom of others",
+      "date": "2026-12-17",
+      "createdAt": "2026-12-17T00:35:02.513Z"
+    },
+    {
+      "hash": "c100784506a8e78a0225d207cdbd2e7de09e528fcbec59167cad28d352d7cb83",
+      "author": "Swami Vivekananda",
+      "authorNormalized": "vivekananda",
+      "quoteNormalized": "the mind is but the subtle part of the body and the body the gross part of the mind",
+      "quoteSnippet": "The mind is but the subtle part of the body, and the body the gross part of the mind.",
+      "date": "2026-12-17",
+      "createdAt": "2026-12-17T00:35:05.099Z"
+    },
+    {
+      "hash": "7e9fbcb11afa64a8c748cd0ea4fa0f449dc941e3f664058e4a86870bdd3f9ebc",
+      "author": "Aristotle",
+      "authorNormalized": "aristotle",
+      "quoteNormalized": "wealth is evidently not the good we are seeking for it is merely useful and for the sake of something else",
+      "quoteSnippet": "Wealth is evidently not the good we are seeking; for it is merely useful and for the sake of something else.",
+      "date": "2026-12-17",
+      "createdAt": "2026-12-17T00:35:06.345Z"
     }
   ],
   "recent": [
@@ -281,6 +326,31 @@
       "date": "2026-12-16",
       "author": "Seneca the Younger",
       "quote": "It is not the man who has too little, but the man who craves more, that is poor."
+    },
+    {
+      "date": "2026-12-17",
+      "author": "Epictetus",
+      "quote": "First say to yourself what you would be; and then do what you have to do."
+    },
+    {
+      "date": "2026-12-17",
+      "author": "A. P. J. Abdul Kalam",
+      "quote": "Man needs his difficulties because they are necessary to enjoy success."
+    },
+    {
+      "date": "2026-12-17",
+      "author": "Nelson Mandela",
+      "quote": "To be free is not merely to cast off one's chains, but to live in a way that respects and enhances the freedom of others."
+    },
+    {
+      "date": "2026-12-17",
+      "author": "Swami Vivekananda",
+      "quote": "The mind is but the subtle part of the body, and the body the gross part of the mind."
+    },
+    {
+      "date": "2026-12-17",
+      "author": "Aristotle",
+      "quote": "Wealth is evidently not the good we are seeking; for it is merely useful and for the sake of something else."
     }
   ]
 }
