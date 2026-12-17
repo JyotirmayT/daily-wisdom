@@ -224,6 +224,51 @@
       "quoteSnippet": "Wealth is evidently not the good we are seeking; for it is merely useful and for the sake of something else.",
       "date": "2026-12-17",
       "createdAt": "2026-12-17T00:35:06.345Z"
+    },
+    {
+      "hash": "b0e3f5a96bf01f96c0b3ee432c50467b0d9fd6c04f962607c7d477aa5db1cb3d",
+      "author": "Henry David Thoreau",
+      "authorNormalized": "henry david thoreau",
+      "quoteNormalized": "go confidently in the direction of your dreams live the life you have imagined",
+      "quoteSnippet": "Go confidently in the direction of your dreams! Live the life you have imagined.",
+      "date": "2026-12-18",
+      "createdAt": "2026-12-17T22:26:17.399Z"
+    },
+    {
+      "hash": "6c0910bfffe9f743c4345666e570479d3d9beed10b0cac5cd32815d02166b771",
+      "author": "Sarvepalli Radhakrishnan",
+      "authorNormalized": "sarvepalli radhakrishnan",
+      "quoteNormalized": "the true end of education is to awaken the inner soul of the student and to make him conscious of his own spiritual nature",
+      "quoteSnippet": "The true end of education is to awaken the inner soul of the student and to make him conscious of his own spiritual natu",
+      "date": "2026-12-18",
+      "createdAt": "2026-12-17T22:26:30.196Z"
+    },
+    {
+      "hash": "9fca8552bf9b7bf12dfd48d84c703b8883c3f0126b61c34588e07a92f67b467f",
+      "author": "Marcus Aurelius",
+      "authorNormalized": "marcus aurelius",
+      "quoteNormalized": "we are made for cooperation like feet like hands like the rows of the upper and lower teeth to act against one another then is contrary to nature",
+      "quoteSnippet": "We are made for cooperation, like feet, like hands, like the rows of the upper and lower teeth. To act against one anoth",
+      "date": "2026-12-18",
+      "createdAt": "2026-12-17T22:26:37.565Z"
+    },
+    {
+      "hash": "b48784225ef7fa99a1fc894ca4652e1fd11eaddb08d5abaafbf5c4008bf4891c",
+      "author": "Sri Aurobindo",
+      "authorNormalized": "aurobindo",
+      "quoteNormalized": "the body is the means of all our work here",
+      "quoteSnippet": "The body is the means of all our work here.",
+      "date": "2026-12-18",
+      "createdAt": "2026-12-17T22:26:53.036Z"
+    },
+    {
+      "hash": "cff61a1a7833a614e1a020cffaf3d412695f16a146a20fdf3a1bac87e2474ab8",
+      "author": "Adam Smith",
+      "authorNormalized": "adam smith",
+      "quoteNormalized": "no society can surely be flourishing and happy of which the far greater part of the members are poor and miserable",
+      "quoteSnippet": "No society can surely be flourishing and happy, of which the far greater part of the members are poor and miserable.",
+      "date": "2026-12-18",
+      "createdAt": "2026-12-17T22:26:58.047Z"
     }
   ],
   "recent": [
@@ -351,6 +396,31 @@
       "date": "2026-12-17",
       "author": "Aristotle",
       "quote": "Wealth is evidently not the good we are seeking; for it is merely useful and for the sake of something else."
+    },
+    {
+      "date": "2026-12-18",
+      "author": "Henry David Thoreau",
+      "quote": "Go confidently in the direction of your dreams! Live the life you have imagined."
+    },
+    {
+      "date": "2026-12-18",
+      "author": "Sarvepalli Radhakrishnan",
+      "quote": "The true end of education is to awaken the inner soul of the student and to make him conscious of his own spiritual nature."
+    },
+    {
+      "date": "2026-12-18",
+      "author": "Marcus Aurelius",
+      "quote": "We are made for cooperation, like feet, like hands, like the rows of the upper and lower teeth. To act against one another then is contrary to nature."
+    },
+    {
+      "date": "2026-12-18",
+      "author": "Sri Aurobindo",
+      "quote": "The body is the means of all our work here."
+    },
+    {
+      "date": "2026-12-18",
+      "author": "Adam Smith",
+      "quote": "No society can surely be flourishing and happy, of which the far greater part of the members are poor and miserable."
     }
   ]
 }
