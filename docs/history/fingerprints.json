@@ -269,6 +269,51 @@
       "quoteSnippet": "No society can surely be flourishing and happy, of which the far greater part of the members are poor and miserable.",
       "date": "2026-12-18",
       "createdAt": "2026-12-17T22:26:58.047Z"
+    },
+    {
+      "hash": "0ba1cef3e5cf2fc7b15e08c2744c2630945f29532be1ae1c542ddd97e879e70e",
+      "author": "Aristotle",
+      "authorNormalized": "aristotle",
+      "quoteNormalized": "in all things of nature there is something of the marvelous",
+      "quoteSnippet": "In all things of nature there is something of the marvelous.",
+      "date": "2026-12-19",
+      "createdAt": "2026-12-18T22:23:28.400Z"
+    },
+    {
+      "hash": "2ba9e386a73e99aa7427e8434742e1ff881cecb0624f300ce851ba09ca26ad36",
+      "author": "Swami Vivekananda",
+      "authorNormalized": "vivekananda",
+      "quoteNormalized": "arise awake and stop not till the goal is reached",
+      "quoteSnippet": "Arise, awake, and stop not till the goal is reached.",
+      "date": "2026-12-19",
+      "createdAt": "2026-12-18T22:23:36.281Z"
+    },
+    {
+      "hash": "400c3dc45ee43f0442e02e1ac523d3809f2f073292239616c825e7cbdc1014c0",
+      "author": "Epictetus",
+      "authorNormalized": "epictetus",
+      "quoteNormalized": "no man is free who is not master of himself",
+      "quoteSnippet": "No man is free who is not master of himself.",
+      "date": "2026-12-19",
+      "createdAt": "2026-12-18T22:23:37.844Z"
+    },
+    {
+      "hash": "5c6cc141a8944e3b149669015546da3f235ab880c8aeb8049f63d7594c05d66c",
+      "author": "Mahatma Gandhi",
+      "authorNormalized": "gandhi",
+      "quoteNormalized": "a man is but the product of his thoughts what he thinks he becomes",
+      "quoteSnippet": "A man is but the product of his thoughts; what he thinks, he becomes.",
+      "date": "2026-12-19",
+      "createdAt": "2026-12-18T22:23:44.318Z"
+    },
+    {
+      "hash": "6e13814fddab1268692e812c7efce6a66c82d0f72ab630f6bdcc340a434363d4",
+      "author": "Nelson Mandela",
+      "authorNormalized": "nelson mandela",
+      "quoteNormalized": "it always seems impossible until it s done",
+      "quoteSnippet": "It always seems impossible until it's done.",
+      "date": "2026-12-19",
+      "createdAt": "2026-12-18T22:23:45.839Z"
     }
   ],
   "recent": [
@@ -421,6 +466,31 @@
       "date": "2026-12-18",
       "author": "Adam Smith",
       "quote": "No society can surely be flourishing and happy, of which the far greater part of the members are poor and miserable."
+    },
+    {
+      "date": "2026-12-19",
+      "author": "Aristotle",
+      "quote": "In all things of nature there is something of the marvelous."
+    },
+    {
+      "date": "2026-12-19",
+      "author": "Swami Vivekananda",
+      "quote": "Arise, awake, and stop not till the goal is reached."
+    },
+    {
+      "date": "2026-12-19",
+      "author": "Epictetus",
+      "quote": "No man is free who is not master of himself."
+    },
+    {
+      "date": "2026-12-19",
+      "author": "Mahatma Gandhi",
+      "quote": "A man is but the product of his thoughts; what he thinks, he becomes."
+    },
+    {
+      "date": "2026-12-19",
+      "author": "Nelson Mandela",
+      "quote": "It always seems impossible until it's done."
     }
   ]
 }
