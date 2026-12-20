@@ -314,6 +314,51 @@
       "quoteSnippet": "It always seems impossible until it's done.",
       "date": "2026-12-19",
       "createdAt": "2026-12-18T22:23:45.839Z"
+    },
+    {
+      "hash": "608227a7e03a8afee2ec63fcec25fe7c05996fab41be06eb816a15e03c586cfc",
+      "author": "Henry Wadsworth Longfellow",
+      "authorNormalized": "henry wadsworth longfellow",
+      "quoteNormalized": "act act in the living present heart within and god o erhead",
+      "quoteSnippet": "Act,— act in the living Present! Heart within, and God o'erhead!",
+      "date": "2026-12-21",
+      "createdAt": "2026-12-20T21:53:51.957Z"
+    },
+    {
+      "hash": "69888d3fc43c332589e689a6ee4a0d2cbfcdcd2bfedee4b23eddd3808c4d1a31",
+      "author": "Sarvepalli Radhakrishnan",
+      "authorNormalized": "sarvepalli radhakrishnan",
+      "quoteNormalized": "the true teachers are those who help us think for ourselves",
+      "quoteSnippet": "The true teachers are those who help us think for ourselves.",
+      "date": "2026-12-21",
+      "createdAt": "2026-12-20T21:53:54.304Z"
+    },
+    {
+      "hash": "5de1505fbb5bf295c3cd059cbb45d268a9f62e62a693f0f32ffda6931eae2fd4",
+      "author": "Martin Luther King, Jr.",
+      "authorNormalized": "martin luther king jr",
+      "quoteNormalized": "people fail to get along because they fear each other they fear each other because they don t know each other they don t know each other because they have not communicated with each other",
+      "quoteSnippet": "People fail to get along because they fear each other; they fear each other because they don't know each other; they don",
+      "date": "2026-12-21",
+      "createdAt": "2026-12-20T21:54:05.623Z"
+    },
+    {
+      "hash": "e938a5932372581d6b81c018d56e4486d5b570a58a8a3483d539bf048800ef3a",
+      "author": "Sri Aurobindo",
+      "authorNormalized": "aurobindo",
+      "quoteNormalized": "the body is the instrument the first instrument of our yoga and of all our inner growth",
+      "quoteSnippet": "The body is the instrument, the first instrument of our yoga and of all our inner growth.",
+      "date": "2026-12-21",
+      "createdAt": "2026-12-20T21:54:14.756Z"
+    },
+    {
+      "hash": "5d6a9693153a7565e3016502b15257f25e3503103e8348043cccd8f2e75dcc5f",
+      "author": "Adam Smith",
+      "authorNormalized": "adam smith",
+      "quoteNormalized": "money makes a great part of the happiness of human life to those who have been from their infancy educated to consider it in that light",
+      "quoteSnippet": "Money makes a great part of the happiness of human life to those who have been from their infancy educated to consider i",
+      "date": "2026-12-21",
+      "createdAt": "2026-12-20T21:54:19.463Z"
     }
   ],
   "recent": [
@@ -491,6 +536,31 @@
       "date": "2026-12-19",
       "author": "Nelson Mandela",
       "quote": "It always seems impossible until it's done."
+    },
+    {
+      "date": "2026-12-21",
+      "author": "Henry Wadsworth Longfellow",
+      "quote": "Act,— act in the living Present! Heart within, and God o'erhead!"
+    },
+    {
+      "date": "2026-12-21",
+      "author": "Sarvepalli Radhakrishnan",
+      "quote": "The true teachers are those who help us think for ourselves."
+    },
+    {
+      "date": "2026-12-21",
+      "author": "Martin Luther King, Jr.",
+      "quote": "People fail to get along because they fear each other; they fear each other because they don't know each other; they don't know each other because they have not communicated with each other."
+    },
+    {
+      "date": "2026-12-21",
+      "author": "Sri Aurobindo",
+      "quote": "The body is the instrument, the first instrument of our yoga and of all our inner growth."
+    },
+    {
+      "date": "2026-12-21",
+      "author": "Adam Smith",
+      "quote": "Money makes a great part of the happiness of human life to those who have been from their infancy educated to consider it in that light."
     }
   ]
 }
