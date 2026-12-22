@@ -359,6 +359,51 @@
       "quoteSnippet": "Money makes a great part of the happiness of human life to those who have been from their infancy educated to consider i",
       "date": "2026-12-21",
       "createdAt": "2026-12-20T21:54:19.463Z"
+    },
+    {
+      "hash": "2a770888d77e958f78dfb8bd8ae5bf74f6d0fc28f9edfc724e55bc8ddf333a35",
+      "author": "Rene Descartes",
+      "authorNormalized": "rene descartes",
+      "quoteNormalized": "i think therefore i am",
+      "quoteSnippet": "I think, therefore I am.",
+      "date": "2026-12-23",
+      "createdAt": "2026-12-22T23:30:31.780Z"
+    },
+    {
+      "hash": "742d8e3d822d9ef94a0171eec23d0b74d56de719a25e76c7d5f06c4bdc47c5c9",
+      "author": "Sarvepalli Radhakrishnan",
+      "authorNormalized": "sarvepalli radhakrishnan",
+      "quoteNormalized": "man is a complex being he has a physical body a vital urge an emotional make up an intellectual capacity and a spiritual dimension",
+      "quoteSnippet": "Man is a complex being; he has a physical body, a vital urge, an emotional make-up, an intellectual capacity and a spiri",
+      "date": "2026-12-23",
+      "createdAt": "2026-12-22T23:30:43.004Z"
+    },
+    {
+      "hash": "2c5b3d4e769680e191dc988e097c7862c771b54968a203961c25f6dd4c043381",
+      "author": "Martin Luther King, Jr.",
+      "authorNormalized": "martin luther king jr",
+      "quoteNormalized": "let no man pull you so low as to hate him",
+      "quoteSnippet": "Let no man pull you so low as to hate him.",
+      "date": "2026-12-23",
+      "createdAt": "2026-12-22T23:30:44.880Z"
+    },
+    {
+      "hash": "b87635cd5ba9b6e81e4b39baf3678ca430476d2436452ae8cf1bcbd15bf7f6b8",
+      "author": "Sri Aurobindo",
+      "authorNormalized": "aurobindo",
+      "quoteNormalized": "if the physical is properly developed it can be made a most admirable instrument for the divine play",
+      "quoteSnippet": "If the physical is properly developed, it can be made a most admirable instrument for the divine play.",
+      "date": "2026-12-23",
+      "createdAt": "2026-12-22T23:30:47.945Z"
+    },
+    {
+      "hash": "467cb83aeb2f5473b933e6018112b6b03e8de428a01f17b83326d2da52aac1e1",
+      "author": "Euripides",
+      "authorNormalized": "euripides",
+      "quoteNormalized": "money is best gold wherever it may be",
+      "quoteSnippet": "Money is best gold, wherever it may be.",
+      "date": "2026-12-23",
+      "createdAt": "2026-12-22T23:30:49.401Z"
     }
   ],
   "recent": [
@@ -561,6 +606,31 @@
       "date": "2026-12-21",
       "author": "Adam Smith",
       "quote": "Money makes a great part of the happiness of human life to those who have been from their infancy educated to consider it in that light."
+    },
+    {
+      "date": "2026-12-23",
+      "author": "Rene Descartes",
+      "quote": "I think, therefore I am."
+    },
+    {
+      "date": "2026-12-23",
+      "author": "Sarvepalli Radhakrishnan",
+      "quote": "Man is a complex being; he has a physical body, a vital urge, an emotional make-up, an intellectual capacity and a spiritual dimension."
+    },
+    {
+      "date": "2026-12-23",
+      "author": "Martin Luther King, Jr.",
+      "quote": "Let no man pull you so low as to hate him."
+    },
+    {
+      "date": "2026-12-23",
+      "author": "Sri Aurobindo",
+      "quote": "If the physical is properly developed, it can be made a most admirable instrument for the divine play."
+    },
+    {
+      "date": "2026-12-23",
+      "author": "Euripides",
+      "quote": "Money is best gold, wherever it may be."
     }
   ]
 }
