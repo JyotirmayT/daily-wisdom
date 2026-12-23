@@ -404,6 +404,51 @@
       "quoteSnippet": "Money is best gold, wherever it may be.",
       "date": "2026-12-23",
       "createdAt": "2026-12-22T23:30:49.401Z"
+    },
+    {
+      "hash": "28bab1fe58c625d4bc4581ff76fb4bfaa7dcc723f2ef467cc3738c5b73f3a5e4",
+      "author": "Marcus Tullius Cicero",
+      "authorNormalized": "marcus tullius cicero",
+      "quoteNormalized": "if you have a garden and a library you have everything you need",
+      "quoteSnippet": "If you have a garden and a library, you have everything you need.",
+      "date": "2026-12-24",
+      "createdAt": "2026-12-23T23:28:03.451Z"
+    },
+    {
+      "hash": "9c536aac95416ee5d8597f11582c3eeb18bcab7d0d64c3cdc458224390dc70d0",
+      "author": "Sri Aurobindo",
+      "authorNormalized": "aurobindo",
+      "quoteNormalized": "true purpose is not found in seeking comfort but in realizing the deeper potential within",
+      "quoteSnippet": "True purpose is not found in seeking comfort, but in realizing the deeper potential within.",
+      "date": "2026-12-24",
+      "createdAt": "2026-12-23T23:28:15.729Z"
+    },
+    {
+      "hash": "0e6f97c507ad6d0e920d2c576811a9757e24e6e9da9835afbca6975e1ddec88c",
+      "author": "Martin Luther King, Jr.",
+      "authorNormalized": "martin luther king jr",
+      "quoteNormalized": "darkness cannot drive out darkness only light can do that hate cannot drive out hate only love can do that",
+      "quoteSnippet": "Darkness cannot drive out darkness: only light can do that. Hate cannot drive out hate: only love can do that.",
+      "date": "2026-12-24",
+      "createdAt": "2026-12-23T23:28:18.545Z"
+    },
+    {
+      "hash": "e36d8557bdef4d89ff9fac23592b4a7547c7ebbbbcecacca5bd19081f5925b66",
+      "author": "Swami Vivekananda",
+      "authorNormalized": "vivekananda",
+      "quoteNormalized": "the physical body is the first and chief instrument we have for realizing any higher truth or attaining any strength",
+      "quoteSnippet": "The physical body is the first and chief instrument we have for realizing any higher truth or attaining any strength.",
+      "date": "2026-12-24",
+      "createdAt": "2026-12-23T23:28:27.018Z"
+    },
+    {
+      "hash": "e88820f71b6bfc16e12148b21200188d9eb2a4f6c482b86affbd9433b53e70e2",
+      "author": "George Bernard Shaw",
+      "authorNormalized": "george bernard shaw",
+      "quoteNormalized": "the lack of money is the root of all evil",
+      "quoteSnippet": "The lack of money is the root of all evil.",
+      "date": "2026-12-24",
+      "createdAt": "2026-12-23T23:28:30.237Z"
     }
   ],
   "recent": [
@@ -631,6 +676,31 @@
       "date": "2026-12-23",
       "author": "Euripides",
       "quote": "Money is best gold, wherever it may be."
+    },
+    {
+      "date": "2026-12-24",
+      "author": "Marcus Tullius Cicero",
+      "quote": "If you have a garden and a library, you have everything you need."
+    },
+    {
+      "date": "2026-12-24",
+      "author": "Sri Aurobindo",
+      "quote": "True purpose is not found in seeking comfort, but in realizing the deeper potential within."
+    },
+    {
+      "date": "2026-12-24",
+      "author": "Martin Luther King, Jr.",
+      "quote": "Darkness cannot drive out darkness: only light can do that. Hate cannot drive out hate: only love can do that."
+    },
+    {
+      "date": "2026-12-24",
+      "author": "Swami Vivekananda",
+      "quote": "The physical body is the first and chief instrument we have for realizing any higher truth or attaining any strength."
+    },
+    {
+      "date": "2026-12-24",
+      "author": "George Bernard Shaw",
+      "quote": "The lack of money is the root of all evil."
     }
   ]
 }
