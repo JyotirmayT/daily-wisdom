@@ -449,6 +449,51 @@
       "quoteSnippet": "The lack of money is the root of all evil.",
       "date": "2026-12-24",
       "createdAt": "2026-12-23T23:28:30.237Z"
+    },
+    {
+      "hash": "09cc86e6d691080b70086e3f12698ff46abce278ba6dd3156309dc1702c2d7bf",
+      "author": "Aristotle",
+      "authorNormalized": "aristotle",
+      "quoteNormalized": "we are what we repeatedly do excellence then is not an act but a habit",
+      "quoteSnippet": "We are what we repeatedly do. Excellence, then, is not an act, but a habit.",
+      "date": "2026-12-25",
+      "createdAt": "2026-12-24T23:12:44.372Z"
+    },
+    {
+      "hash": "212e6266b838c68f17bca48fc55bd75980fc872e96797ad15ff1a28f517c57ce",
+      "author": "Sarvepalli Radhakrishnan",
+      "authorNormalized": "sarvepalli radhakrishnan",
+      "quoteNormalized": "religion is not a creed or a code but an insight into reality",
+      "quoteSnippet": "Religion is not a creed or a code, but an insight into reality.",
+      "date": "2026-12-25",
+      "createdAt": "2026-12-24T23:12:47.096Z"
+    },
+    {
+      "hash": "184686f7892f3a67704486120de697881eb1df59d3e79dcf1e90b2869ecbb9bb",
+      "author": "Martin Luther King, Jr.",
+      "authorNormalized": "martin luther king jr",
+      "quoteNormalized": "we must learn to live together as brothers or perish together as fools",
+      "quoteSnippet": "We must learn to live together as brothers or perish together as fools.",
+      "date": "2026-12-25",
+      "createdAt": "2026-12-24T23:12:48.842Z"
+    },
+    {
+      "hash": "1406829ace951e0b2b755bbd40f982c94a69270ed3c6220a3f616957dbd39a8a",
+      "author": "Sri Aurobindo",
+      "authorNormalized": "aurobindo",
+      "quoteNormalized": "our ideal is a physical life as divinely beautiful as richly perfect as full of higher meaning and power as the highest mental and spiritual aspirations can demand",
+      "quoteSnippet": "Our ideal is a physical life as divinely beautiful, as richly perfect, as full of higher meaning and power as the highes",
+      "date": "2026-12-25",
+      "createdAt": "2026-12-24T23:12:50.547Z"
+    },
+    {
+      "hash": "18b363684a3202b050f0ea11c5ff70bbab0f80838a9aaf70f1de1f6bb1b47f0b",
+      "author": "Euripides",
+      "authorNormalized": "euripides",
+      "quoteNormalized": "money is the best and truest friend for mortals",
+      "quoteSnippet": "Money is the best and truest friend for mortals.",
+      "date": "2026-12-25",
+      "createdAt": "2026-12-24T23:12:52.776Z"
     }
   ],
   "recent": [
@@ -701,6 +746,31 @@
       "date": "2026-12-24",
       "author": "George Bernard Shaw",
       "quote": "The lack of money is the root of all evil."
+    },
+    {
+      "date": "2026-12-25",
+      "author": "Aristotle",
+      "quote": "We are what we repeatedly do. Excellence, then, is not an act, but a habit."
+    },
+    {
+      "date": "2026-12-25",
+      "author": "Sarvepalli Radhakrishnan",
+      "quote": "Religion is not a creed or a code, but an insight into reality."
+    },
+    {
+      "date": "2026-12-25",
+      "author": "Martin Luther King, Jr.",
+      "quote": "We must learn to live together as brothers or perish together as fools."
+    },
+    {
+      "date": "2026-12-25",
+      "author": "Sri Aurobindo",
+      "quote": "Our ideal is a physical life as divinely beautiful, as richly perfect, as full of higher meaning and power as the highest mental and spiritual aspirations can demand."
+    },
+    {
+      "date": "2026-12-25",
+      "author": "Euripides",
+      "quote": "Money is the best and truest friend for mortals."
     }
   ]
 }

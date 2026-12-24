@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-24T23:12:52.776Z",
+  "quotes": [
+    {
+      "id": "2026-12-25-life-0",
+      "date": "2026-12-25",
+      "theme": "life",
+      "author": "Aristotle",
+      "authorRole": "Ancient Greek Philosopher and Polymath",
+      "authorImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Aristotle_Altemps_Inv8575.jpg/330px-Aristotle_Altemps_Inv8575.jpg",
+      "quote": "We are what we repeatedly do. Excellence, then, is not an act, but a habit.",
+      "meaning": "This insight highlights that our long-term character and achievements are the direct result of our daily routines rather than isolated actions. True mastery and virtue are built quietly over time through consistent practice and deliberate daily choices.",
+      "application": "1. Identify one positive routine you want to establish and schedule it into your daily calendar.\n2. Examine a small negative habit you practice regularly and replace it with a constructive alternative.\n3. Focus completely on executing today's tasks well, trusting that consistency matters more than perfection.",
+      "mood": "disciplined",
+      "imageUrl": "https://images.unsplash.com/photo-1696244425933-8b95412e686f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTYxNDk3fDB8MXxzZWFyY2h8OXx8bWluaW1hbGlzdCUyMGRlc2VydCUyMGR1bmVzJTIwc2hhZG93JTIwZGF3bnxlbnwxfDF8fHwxNzk4MTUzOTY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Ze Paulo on Unsplash",
+      "sourceUrl": "https://en.wikiquote.org/wiki/Aristotle"
+    },
+    {
+      "id": "2026-12-25-purpose-1",
+      "date": "2026-12-25",
+      "theme": "purpose",
+      "author": "Sarvepalli Radhakrishnan",
+      "authorRole": "Philosopher and Statesman",
+      "authorImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Photograph_of_Sarvepalli_Radhakrishnan_presented_to_First_Lady_Jacqueline_Kennedy_in_1962.jpg/330px-Photograph_of_Sarvepalli_Radhakrishnan_presented_to_First_Lady_Jacqueline_Kennedy_in_1962.jpg",
+      "quote": "Religion is not a creed or a code, but an insight into reality.",
+      "meaning": "True purpose and spiritual depth come from directly experiencing truth rather than simply following rigid dogma or rules. When we look past superficial labels and seek genuine understanding, our actions naturally align with a higher sense of meaning.",
+      "application": "1. Pause today to question one habitual belief or routine assumption you hold, seeking its deeper root.\n2. Engage in a quiet moment of reflection or meditation to center your mind away from external distractions.\n3. Approach your daily tasks with curiosity and presence rather than operating purely on autopilot.",
+      "mood": "reflective",
+      "imageUrl": "https://images.unsplash.com/photo-1562814830-8286a3397045?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTYxNDk3fDB8MXxzZWFyY2h8Nnx8dHdpbGlnaHQlMjBvY2VhbiUyMGhvcml6b24lMjBtaW5pbWFsJTIwYXRtb3NwaGVyaWN8ZW58MXwxfHx8MTc5ODE1Mzk2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Dave Hoefler on Unsplash",
+      "sourceUrl": "https://en.wikiquote.org/wiki/Sarvepalli_Radhakrishnan"
+    },
+    {
+      "id": "2026-12-25-relationships-2",
+      "date": "2026-12-25",
+      "theme": "relationships",
+      "author": "Martin Luther King, Jr.",
+      "authorRole": "Civil Rights Leader and Minister",
+      "authorImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Martin_Luther_King%2C_Jr._and_Lyndon_Johnson_%28cropped%29.jpg/330px-Martin_Luther_King%2C_Jr._and_Lyndon_Johnson_%28cropped%29.jpg",
+      "quote": "We must learn to live together as brothers or perish together as fools.",
+      "meaning": "This insight highlights that human survival and fulfillment depend entirely on mutual cooperation and deep connection rather than division. Relationships—whether personal, communal, or global—require us to embrace our shared humanity to avoid conflict and mutual destruction.",
+      "application": "1. Reach out to someone you have had a disagreement with and offer a gesture of reconciliation.\n2. Practice active listening in your next conversation without interrupting or planning your rebuttal.\n3. Perform a collaborative act of kindness in your local community to strengthen social bonds.",
+      "mood": "warm",
+      "imageUrl": "https://images.unsplash.com/photo-1598183323109-550fe0c9e3ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTYxNDk3fDB8MXxzZWFyY2h8OHx8d2FybSUyMHN1bnNldCUyMGNhbG0lMjBvY2VhbiUyMHdhdmVzJTIwbWluaW1hbHxlbnwxfDF8fHwxNzk4MTUzOTY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Maksim Shutov on Unsplash",
+      "sourceUrl": "https://en.wikiquote.org/wiki/Martin_Luther_King_Jr."
+    },
+    {
+      "id": "2026-12-25-health-3",
+      "date": "2026-12-25",
+      "theme": "health",
+      "author": "Sri Aurobindo",
+      "authorRole": "Indian philosopher and yogi",
+      "authorImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Sri_aurobindo.jpg/330px-Sri_aurobindo.jpg",
+      "quote": "Our ideal is a physical life as divinely beautiful, as richly perfect, as full of higher meaning and power as the highest mental and spiritual aspirations can demand.",
+      "meaning": "Physical health and bodily vitality are not separate from spiritual growth, but rather the foundation upon which higher ideals are built. This quote reminds us to honor our physical form by cultivating vitality, strength, and grace in our everyday habits.",
+      "application": "1. Nourish your body today with wholesome, clean food that supports your natural energy and long-term vitality.\n2. Engage in a physical activity or mindful movement that makes you feel strong, alive, and balanced.\n3. Take a few intentional moments to practice deep, calming breathing to center your mind and body.",
+      "mood": "energetic",
+      "imageUrl": "https://images.unsplash.com/photo-1791340986499-9bc3632c8685?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTYxNDk3fDB8MXxzZWFyY2h8Nnx8Z29sZGVuJTIwc3VucmlzZSUyMG1vdW50YWluJTIwcmlkZ2UlMjB3YXJtJTIwbGlnaHR8ZW58MXwxfHx8MTc5ODE1Mzk3MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Ardiansyah on Unsplash",
+      "sourceUrl": "https://en.wikiquote.org/wiki/Sri_Aurobindo"
+    },
+    {
+      "id": "2026-12-25-money-4",
+      "date": "2026-12-25",
+      "theme": "money",
+      "author": "Euripides",
+      "authorRole": "Ancient Greek Playwright",
+      "authorImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Euripide_%28cropped%29.jpg/330px-Euripide_%28cropped%29.jpg",
+      "quote": "Money is the best and truest friend for mortals.",
+      "meaning": "This quote highlights the practical power of financial security in navigating the uncertainties of human life. It suggests that having material resources offers independence, safety, and a reliable means to solve everyday problems.",
+      "application": "1. Review your current savings to build an emergency fund that provides personal security.\n2. Create a monthly budget that prioritizes your essential needs and long-term stability.\n3. Make a conscious effort to eliminate unnecessary debt to reduce daily financial stress.",
+      "mood": "grounded",
+      "imageUrl": "https://images.unsplash.com/photo-1761166478894-050f5424e181?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTYxNDk3fDB8MXxzZWFyY2h8OXx8cGVhY2VmdWwlMjBmb3Jlc3QlMjBtaXN0JTIwbmF0dXJlJTIwbWluaW1hbHxlbnwxfDF8fHwxNzk4MTUzOTcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Artem on Unsplash",
+      "sourceUrl": "https://en.wikiquote.org/wiki/Euripides"
+    }
+  ]
+}
