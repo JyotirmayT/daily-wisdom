@@ -494,6 +494,51 @@
       "quoteSnippet": "Money is the best and truest friend for mortals.",
       "date": "2026-12-25",
       "createdAt": "2026-12-24T23:12:52.776Z"
+    },
+    {
+      "hash": "6ccb52dbb6fb381a55ebaa3fba0cbd902bca25efe05e60248454f933aee77ea3",
+      "author": "Marcus Tullius Cicero",
+      "authorNormalized": "marcus tullius cicero",
+      "quoteNormalized": "a room without books is like a body without a soul",
+      "quoteSnippet": "A room without books is like a body without a soul.",
+      "date": "2026-12-26",
+      "createdAt": "2026-12-25T23:10:29.490Z"
+    },
+    {
+      "hash": "165028482332547d962bc3ae9be7c93867af7ca68740fced348ca7d3927b9a7b",
+      "author": "A. P. J. Abdul Kalam",
+      "authorNormalized": "a p j abdul kalam",
+      "quoteNormalized": "excellence is a continuous process and not an accident",
+      "quoteSnippet": "Excellence is a continuous process and not an accident.",
+      "date": "2026-12-26",
+      "createdAt": "2026-12-25T23:10:43.285Z"
+    },
+    {
+      "hash": "4afe1124ed7db6ed8faf4723f0fdb8d0bc3632191f9fbbbda11abbd0f1aa04ab",
+      "author": "Albert Einstein",
+      "authorNormalized": "albert einstein",
+      "quoteNormalized": "imagination is more important than knowledge for knowledge is limited whereas imagination embraces the entire world stimulating progress giving birth to evolution",
+      "quoteSnippet": "Imagination is more important than knowledge. For knowledge is limited, whereas imagination embraces the entire world, s",
+      "date": "2026-12-26",
+      "createdAt": "2026-12-25T23:10:51.914Z"
+    },
+    {
+      "hash": "56173faf829c362fd224ae145fbe476f551137353cee6e5bd252403abd096dc2",
+      "author": "Rabindranath Tagore",
+      "authorNormalized": "rabindranath tagore",
+      "quoteNormalized": "love s gift cannot be given it waits to be accepted",
+      "quoteSnippet": "Love's gift cannot be given, it waits to be accepted.",
+      "date": "2026-12-26",
+      "createdAt": "2026-12-25T23:10:56.952Z"
+    },
+    {
+      "hash": "1dea39c673be53bbed979f87a2801b8ed8a2267ac7ee5be747d26329a63f3400",
+      "author": "Eleanor Roosevelt",
+      "authorNormalized": "eleanor roosevelt",
+      "quoteNormalized": "you gain strength courage and confidence by every experience in which you really stop to look fear in the eye you must do the thing you think you cannot do",
+      "quoteSnippet": "You gain strength, courage, and confidence by every experience in which you really stop to look fear in the eye... You m",
+      "date": "2026-12-26",
+      "createdAt": "2026-12-25T23:11:01.981Z"
     }
   ],
   "recent": [
@@ -771,6 +816,31 @@
       "date": "2026-12-25",
       "author": "Euripides",
       "quote": "Money is the best and truest friend for mortals."
+    },
+    {
+      "date": "2026-12-26",
+      "author": "Marcus Tullius Cicero",
+      "quote": "A room without books is like a body without a soul."
+    },
+    {
+      "date": "2026-12-26",
+      "author": "A. P. J. Abdul Kalam",
+      "quote": "Excellence is a continuous process and not an accident."
+    },
+    {
+      "date": "2026-12-26",
+      "author": "Albert Einstein",
+      "quote": "Imagination is more important than knowledge. For knowledge is limited, whereas imagination embraces the entire world, stimulating progress, giving birth to evolution."
+    },
+    {
+      "date": "2026-12-26",
+      "author": "Rabindranath Tagore",
+      "quote": "Love's gift cannot be given, it waits to be accepted."
+    },
+    {
+      "date": "2026-12-26",
+      "author": "Eleanor Roosevelt",
+      "quote": "You gain strength, courage, and confidence by every experience in which you really stop to look fear in the eye... You must do the thing you think you cannot do."
     }
   ]
 }
