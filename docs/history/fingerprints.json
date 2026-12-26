@@ -539,6 +539,51 @@
       "quoteSnippet": "You gain strength, courage, and confidence by every experience in which you really stop to look fear in the eye... You m",
       "date": "2026-12-26",
       "createdAt": "2026-12-25T23:11:01.981Z"
+    },
+    {
+      "hash": "95857439ac017522754eebbeeaaf1a39a3e301f4282ddd59c40591f4d7d7aa59",
+      "author": "Ralph Waldo Emerson",
+      "authorNormalized": "ralph waldo emerson",
+      "quoteNormalized": "the first wealth is health",
+      "quoteSnippet": "The first wealth is health.",
+      "date": "2026-12-27",
+      "createdAt": "2026-12-26T22:21:33.184Z"
+    },
+    {
+      "hash": "03aa7ec13156de00d973e65bc55e00bfe6a28230c3c461d5cdc938256e4e9c1d",
+      "author": "Mahatma Gandhi",
+      "authorNormalized": "gandhi",
+      "quoteNormalized": "live as if you were to die tomorrow learn as if you were to live forever",
+      "quoteSnippet": "Live as if you were to die tomorrow. Learn as if you were to live forever.",
+      "date": "2026-12-27",
+      "createdAt": "2026-12-26T22:21:37.833Z"
+    },
+    {
+      "hash": "5cbb023e987119e78403e0f9ac3063dc24a2373d068e867bb00671620a4d3b0c",
+      "author": "George Washington",
+      "authorNormalized": "george washington",
+      "quoteNormalized": "a good character is sooner lost than won",
+      "quoteSnippet": "A good character is sooner lost than won.",
+      "date": "2026-12-27",
+      "createdAt": "2026-12-26T22:21:39.323Z"
+    },
+    {
+      "hash": "adb98e7dd72ff9a27a386ff764634a0252f36e97885c45c06d5a5af70cdf1283",
+      "author": "Sarvepalli Radhakrishnan",
+      "authorNormalized": "sarvepalli radhakrishnan",
+      "quoteNormalized": "the human soul is a spark of the divine",
+      "quoteSnippet": "The human soul is a spark of the divine.",
+      "date": "2026-12-27",
+      "createdAt": "2026-12-26T22:21:43.829Z"
+    },
+    {
+      "hash": "7f2cb7712232d9f391933611e91cc0351e05f89bff20b496b019e3fff8b7b215",
+      "author": "Benjamin Franklin",
+      "authorNormalized": "benjamin franklin",
+      "quoteNormalized": "he that is good for making excuses is seldom good for anything else",
+      "quoteSnippet": "He that is good for making excuses is seldom good for anything else.",
+      "date": "2026-12-27",
+      "createdAt": "2026-12-26T22:21:49.425Z"
     }
   ],
   "recent": [
@@ -841,6 +886,31 @@
       "date": "2026-12-26",
       "author": "Eleanor Roosevelt",
       "quote": "You gain strength, courage, and confidence by every experience in which you really stop to look fear in the eye... You must do the thing you think you cannot do."
+    },
+    {
+      "date": "2026-12-27",
+      "author": "Ralph Waldo Emerson",
+      "quote": "The first wealth is health."
+    },
+    {
+      "date": "2026-12-27",
+      "author": "Mahatma Gandhi",
+      "quote": "Live as if you were to die tomorrow. Learn as if you were to live forever."
+    },
+    {
+      "date": "2026-12-27",
+      "author": "George Washington",
+      "quote": "A good character is sooner lost than won."
+    },
+    {
+      "date": "2026-12-27",
+      "author": "Sarvepalli Radhakrishnan",
+      "quote": "The human soul is a spark of the divine."
+    },
+    {
+      "date": "2026-12-27",
+      "author": "Benjamin Franklin",
+      "quote": "He that is good for making excuses is seldom good for anything else."
     }
   ]
 }
