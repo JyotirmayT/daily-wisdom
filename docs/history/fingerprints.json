@@ -584,6 +584,51 @@
       "quoteSnippet": "He that is good for making excuses is seldom good for anything else.",
       "date": "2026-12-27",
       "createdAt": "2026-12-26T22:21:49.425Z"
+    },
+    {
+      "hash": "909c479fc0478a97715b6fae0119280e54e92a78d5a2fa4e321cc0d3c34bdc1e",
+      "author": "Charles Darwin",
+      "authorNormalized": "charles darwin",
+      "quoteNormalized": "a man who dares to waste one hour of time has not discovered the value of life",
+      "quoteSnippet": "A man who dares to waste one hour of time has not discovered the value of life.",
+      "date": "2026-12-28",
+      "createdAt": "2026-12-27T22:37:44.621Z"
+    },
+    {
+      "hash": "37d6b87b9e8f945a3ad62d8624c6f6555940229b91d8292f134f67bc0d8ee30d",
+      "author": "Sarvepalli Radhakrishnan",
+      "authorNormalized": "sarvepalli radhakrishnan",
+      "quoteNormalized": "the true meaning of life is to be found in the realization of spiritual values",
+      "quoteSnippet": "The true meaning of life is to be found in the realization of spiritual values.",
+      "date": "2026-12-28",
+      "createdAt": "2026-12-27T22:37:50.460Z"
+    },
+    {
+      "hash": "8627d09248c26a7c42229ba1e961c15525e0758eb9b585e8fe41736cb3a49d01",
+      "author": "George Eliot",
+      "authorNormalized": "george eliot",
+      "quoteNormalized": "what greater do we mortal men than that we should be to each other to take a little burden off one another and help one another through this dark and bewildering night",
+      "quoteSnippet": "What greater do we mortal men than that we should be to each other, to take a little burden off one another, and help on",
+      "date": "2026-12-28",
+      "createdAt": "2026-12-27T22:37:56.782Z"
+    },
+    {
+      "hash": "8d0f06a1ee5d8290300b3cb392a0f4be527ed3f4df8c8290754d2f248052d7a9",
+      "author": "Jiddu Krishnamurti",
+      "authorNormalized": "jiddu krishnamurti",
+      "quoteNormalized": "it is no measure of health to be well adjusted to a profoundly sick society",
+      "quoteSnippet": "It is no measure of health to be well adjusted to a profoundly sick society.",
+      "date": "2026-12-28",
+      "createdAt": "2026-12-27T22:38:14.436Z"
+    },
+    {
+      "hash": "7231d3445995c497675d82c85a152bd7a6f34c40a33e0d52898c80cff41d2c98",
+      "author": "Voltaire",
+      "authorNormalized": "voltaire",
+      "quoteNormalized": "money is a good servant but a bad master",
+      "quoteSnippet": "Money is a good servant, but a bad master.",
+      "date": "2026-12-28",
+      "createdAt": "2026-12-27T22:38:22.327Z"
     }
   ],
   "recent": [
@@ -911,6 +956,31 @@
       "date": "2026-12-27",
       "author": "Benjamin Franklin",
       "quote": "He that is good for making excuses is seldom good for anything else."
+    },
+    {
+      "date": "2026-12-28",
+      "author": "Charles Darwin",
+      "quote": "A man who dares to waste one hour of time has not discovered the value of life."
+    },
+    {
+      "date": "2026-12-28",
+      "author": "Sarvepalli Radhakrishnan",
+      "quote": "The true meaning of life is to be found in the realization of spiritual values."
+    },
+    {
+      "date": "2026-12-28",
+      "author": "George Eliot",
+      "quote": "What greater do we mortal men than that we should be to each other, to take a little burden off one another, and help one another through this dark and bewildering night?"
+    },
+    {
+      "date": "2026-12-28",
+      "author": "Jiddu Krishnamurti",
+      "quote": "It is no measure of health to be well adjusted to a profoundly sick society."
+    },
+    {
+      "date": "2026-12-28",
+      "author": "Voltaire",
+      "quote": "Money is a good servant, but a bad master."
     }
   ]
 }
