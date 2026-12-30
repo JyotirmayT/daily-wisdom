@@ -629,6 +629,51 @@
       "quoteSnippet": "Money is a good servant, but a bad master.",
       "date": "2026-12-28",
       "createdAt": "2026-12-27T22:38:22.327Z"
+    },
+    {
+      "hash": "c40d13d357bb117f4f01ceaca46a47220d0fbd5cf9a0f9ef8503f9356efda2ff",
+      "author": "George Eliot",
+      "authorNormalized": "george eliot",
+      "quoteNormalized": "our deeds determine us as much as we determine our deeds",
+      "quoteSnippet": "Our deeds determine us, as much as we determine our deeds.",
+      "date": "2026-12-31",
+      "createdAt": "2026-12-30T23:57:50.832Z"
+    },
+    {
+      "hash": "04bed384212cb27a25dfa365f07964e7bc896509cf54c6047246949a92b342eb",
+      "author": "Jiddu Krishnamurti",
+      "authorNormalized": "jiddu krishnamurti",
+      "quoteNormalized": "freedom is not a reaction freedom is not a choice it is a state of being",
+      "quoteSnippet": "Freedom is not a reaction; freedom is not a choice. It is a state of being.",
+      "date": "2026-12-31",
+      "createdAt": "2026-12-30T23:57:53.086Z"
+    },
+    {
+      "hash": "bc9e7612702e9b5568a12fc912e493bc4e6c88fc8e21a53cd732a7e38fc47d21",
+      "author": "Carl Sagan",
+      "authorNormalized": "carl sagan",
+      "quoteNormalized": "in the vastness of space and the immensity of time it is my joy to share a planet and an epoch with annie",
+      "quoteSnippet": "In the vastness of space and the immensity of time, it is my joy to share a planet and an epoch with Annie.",
+      "date": "2026-12-31",
+      "createdAt": "2026-12-30T23:57:55.745Z"
+    },
+    {
+      "hash": "1d032cd327b777dc9fb19aed76c0fb4c3a167759266550a4b83a19fd3a06f1ef",
+      "author": "Swami Vivekananda",
+      "authorNormalized": "vivekananda",
+      "quoteNormalized": "it is health which is the first good",
+      "quoteSnippet": "It is health which is the first good.",
+      "date": "2026-12-31",
+      "createdAt": "2026-12-30T23:58:02.672Z"
+    },
+    {
+      "hash": "22e85ed1248b3af2c269f62ebcac5f95e5dba4f819d2ad6136e417d457f8f766",
+      "author": "Anton Chekhov",
+      "authorNormalized": "anton chekhov",
+      "quoteNormalized": "it is well known that money like vodka plays peculiar tricks with a man",
+      "quoteSnippet": "It is well known that money, like vodka, plays peculiar tricks with a man.",
+      "date": "2026-12-31",
+      "createdAt": "2026-12-30T23:58:13.402Z"
     }
   ],
   "recent": [
@@ -981,6 +1026,31 @@
       "date": "2026-12-28",
       "author": "Voltaire",
       "quote": "Money is a good servant, but a bad master."
+    },
+    {
+      "date": "2026-12-31",
+      "author": "George Eliot",
+      "quote": "Our deeds determine us, as much as we determine our deeds."
+    },
+    {
+      "date": "2026-12-31",
+      "author": "Jiddu Krishnamurti",
+      "quote": "Freedom is not a reaction; freedom is not a choice. It is a state of being."
+    },
+    {
+      "date": "2026-12-31",
+      "author": "Carl Sagan",
+      "quote": "In the vastness of space and the immensity of time, it is my joy to share a planet and an epoch with Annie."
+    },
+    {
+      "date": "2026-12-31",
+      "author": "Swami Vivekananda",
+      "quote": "It is health which is the first good."
+    },
+    {
+      "date": "2026-12-31",
+      "author": "Anton Chekhov",
+      "quote": "It is well known that money, like vodka, plays peculiar tricks with a man."
     }
   ]
 }

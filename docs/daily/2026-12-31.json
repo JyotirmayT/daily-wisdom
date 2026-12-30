@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-30T23:58:13.403Z",
+  "quotes": [
+    {
+      "id": "2026-12-31-life-0",
+      "date": "2026-12-31",
+      "theme": "life",
+      "author": "George Eliot",
+      "authorRole": "English novelist",
+      "authorImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/George_Eliot%2C_por_Fran%C3%A7ois_D%27Albert_Durade.jpg/330px-George_Eliot%2C_por_Fran%C3%A7ois_D%27Albert_Durade.jpg",
+      "quote": "Our deeds determine us, as much as we determine our deeds.",
+      "meaning": "This quote highlights the reciprocal relationship between our actions and our character. While we make conscious choices to act, those very actions shape who we become over time.",
+      "application": "1. Reflect on one recurring daily habit and assess whether it builds the character you want to have.\n2. Choose one deliberate, positive action to help someone around you today.\n3. Pause before reacting in a difficult moment to ensure your response reflects your core values.",
+      "mood": "grounded",
+      "imageUrl": "https://images.unsplash.com/photo-1599254996190-52278bff9363?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTYxNDk3fDB8MXxzZWFyY2h8Nnx8cGVhY2VmdWwlMjBmb3Jlc3QlMjBtaXN0JTIwbmF0dXJlJTIwbWluaW1hbHxlbnwxfDF8fHwxNzk4Njc1MDcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Max Saeling on Unsplash",
+      "sourceUrl": "https://en.wikiquote.org/wiki/George_Eliot"
+    },
+    {
+      "id": "2026-12-31-purpose-1",
+      "date": "2026-12-31",
+      "theme": "purpose",
+      "author": "Jiddu Krishnamurti",
+      "authorRole": "Philosopher and Speaker",
+      "authorImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Jiddu_Krishnamurti_01.jpg/330px-Jiddu_Krishnamurti_01.jpg",
+      "quote": "Freedom is not a reaction; freedom is not a choice. It is a state of being.",
+      "meaning": "True purpose and liberation do not come from simply reacting against constraints or choosing between limited alternatives. Instead, freedom is an intrinsic, unconditioned state of awareness that arises when we stop struggling against our circumstances and truly understand ourselves.",
+      "application": "1. Pause before reacting to a frustrating situation today to observe your underlying assumptions.\n2. Examine one area of your life where you feel trapped and question whether your choices are driven by fear or genuine understanding.\n3. Spend ten minutes in complete silence without trying to alter your thoughts or feelings.",
+      "mood": "reflective",
+      "imageUrl": "https://images.unsplash.com/photo-1580810363509-3054ce6efeaa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTYxNDk3fDB8MXxzZWFyY2h8M3x8dHdpbGlnaHQlMjBvY2VhbiUyMGhvcml6b24lMjBtaW5pbWFsJTIwYXRtb3NwaGVyaWN8ZW58MXwxfHx8MTc5ODY3NTA3M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Max Ducourneau on Unsplash",
+      "sourceUrl": "https://en.wikiquote.org/wiki/Jiddu_Krishnamurti"
+    },
+    {
+      "id": "2026-12-31-relationships-2",
+      "date": "2026-12-31",
+      "theme": "relationships",
+      "author": "Carl Sagan",
+      "authorRole": "Astronomer and Science Communicator",
+      "authorImageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Carl_Sagan_Planetary_Society.JPG",
+      "quote": "In the vastness of space and the immensity of time, it is my joy to share a planet and an epoch with Annie.",
+      "meaning": "This poignant reflection highlights how extraordinary it is to cross paths with someone special amidst an unfathomably large universe. True human connection brings a profound sense of grounding and immense gratitude for the present moment shared with loved ones.",
+      "application": "1. Express sincere appreciation to a partner or close friend for simply existing in your life.\n2. Pause today to reflect on the rare and fortunate timing of your most meaningful relationships.\n3. Send an unexpected, thoughtful message to someone who makes navigating this world a joyful experience.",
+      "mood": "warm",
+      "imageUrl": "https://images.unsplash.com/photo-1518022525094-218670c9b745?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTYxNDk3fDB8MXxzZWFyY2h8NXx8d2FybSUyMHN1bnNldCUyMGNhbG0lMjBvY2VhbiUyMHdhdmVzJTIwbWluaW1hbHxlbnwxfDF8fHwxNzk4Njc1MDc1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Ryan Loughlin on Unsplash",
+      "sourceUrl": "https://en.wikiquote.org/wiki/Carl_Sagan"
+    },
+    {
+      "id": "2026-12-31-health-3",
+      "date": "2026-12-31",
+      "theme": "health",
+      "author": "Swami Vivekananda",
+      "authorRole": "Indian Hindu monk and philosopher",
+      "authorImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Swami_Vivekananda-1893-09-signed.jpg/330px-Swami_Vivekananda-1893-09-signed.jpg",
+      "quote": "It is health which is the first good.",
+      "meaning": "Physical vitality forms the bedrock of all human endeavor, achievement, and spiritual pursuit. Without a sound and functional body, higher aspirations and daily duties become difficult to sustain.",
+      "application": "1. Prioritize a nourishing, wholesome meal today to fuel your physical well-being.\n2. Engage in at least thirty minutes of intentional physical movement or exercise.\n3. Ensure you schedule adequate rest tonight to allow your body to fully recover.",
+      "mood": "grounded",
+      "imageUrl": "https://images.unsplash.com/photo-1444724334165-e7050f2229a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTYxNDk3fDB8MXxzZWFyY2h8M3x8cGVhY2VmdWwlMjBmb3Jlc3QlMjBtaXN0JTIwbmF0dXJlJTIwbWluaW1hbHxlbnwxfDF8fHwxNzk4Njc1MDcwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Staffan Kjellvestad on Unsplash",
+      "sourceUrl": "https://en.wikiquote.org/wiki/Swami_Vivekananda"
+    },
+    {
+      "id": "2026-12-31-money-4",
+      "date": "2026-12-31",
+      "theme": "money",
+      "author": "Anton Chekhov",
+      "authorRole": "Russian playwright and short-story writer",
+      "authorImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Anton_Chekhov_1889.jpg/330px-Anton_Chekhov_1889.jpg",
+      "quote": "It is well known that money, like vodka, plays peculiar tricks with a man.",
+      "meaning": "Wealth and intoxicants share a strange power to distort human behavior, judgment, and character. When people acquire or lack money, hidden aspects of their personality often emerge, leading them to act in unexpected ways.",
+      "application": "1. Examine your recent financial decisions to see if emotional stress or a desire for status influenced your choices.\n2. Practice financial mindfulness by keeping your spending aligned with your core personal values rather than fleeting impulses.\n3. Cultivate contentment with what you have so that money remains a practical tool rather than a master of your mood.",
+      "mood": "reflective",
+      "imageUrl": "https://images.unsplash.com/photo-1562814830-8286a3397045?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTYxNDk3fDB8MXxzZWFyY2h8Nnx8dHdpbGlnaHQlMjBvY2VhbiUyMGhvcml6b24lMjBtaW5pbWFsJTIwYXRtb3NwaGVyaWN8ZW58MXwxfHx8MTc5ODY3NTA3M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageCredit": "Photo by Dave Hoefler on Unsplash",
+      "sourceUrl": "https://en.wikiquote.org/wiki/Anton_Chekhov"
+    }
+  ]
+}
