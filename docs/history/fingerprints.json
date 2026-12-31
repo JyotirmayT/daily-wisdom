@@ -674,6 +674,51 @@
       "quoteSnippet": "It is well known that money, like vodka, plays peculiar tricks with a man.",
       "date": "2026-12-31",
       "createdAt": "2026-12-30T23:58:13.402Z"
+    },
+    {
+      "hash": "71e6bbdde57a53455ca81881f31eb6f9130f3076661d3662a629c103380dcd3d",
+      "author": "Carl Sagan",
+      "authorNormalized": "carl sagan",
+      "quoteNormalized": "somewhere something is incredible is waiting to be known",
+      "quoteSnippet": "Somewhere, something is incredible is waiting to be known.",
+      "date": "2027-01-01",
+      "createdAt": "2026-12-31T23:52:14.272Z"
+    },
+    {
+      "hash": "786e1860aff529782a03c1accc0456263715cb996b348194c302f15fb50f4a40",
+      "author": "Jiddu Krishnamurti",
+      "authorNormalized": "jiddu krishnamurti",
+      "quoteNormalized": "in understanding yourself you have understood all of humanity",
+      "quoteSnippet": "In understanding yourself you have understood all of humanity.",
+      "date": "2027-01-01",
+      "createdAt": "2026-12-31T23:52:16.075Z"
+    },
+    {
+      "hash": "e6c8249c0729c276800ec22149d6b916ee5735722561182a3625d8a1826a493c",
+      "author": "Martin Buber",
+      "authorNormalized": "martin buber",
+      "quoteNormalized": "all real living is meeting",
+      "quoteSnippet": "All real living is meeting.",
+      "date": "2027-01-01",
+      "createdAt": "2026-12-31T23:52:18.939Z"
+    },
+    {
+      "hash": "0c2099459d569a0e6ae7ad5584edc7f743a8a29f87b64707709810f4389843a4",
+      "author": "Swami Vivekananda",
+      "authorNormalized": "vivekananda",
+      "quoteNormalized": "be strong my young friends that is my advice to you you will be nearer to heaven through football than through the study of the gita",
+      "quoteSnippet": "Be strong, my young friends; that is my advice to you. You will be nearer to Heaven through football than through the st",
+      "date": "2027-01-01",
+      "createdAt": "2026-12-31T23:52:20.665Z"
+    },
+    {
+      "hash": "e9445e67f43d5fac37019ef05574e099f72c358b269a765ef553eac8d2f2074e",
+      "author": "Francis Bacon",
+      "authorNormalized": "francis bacon",
+      "quoteNormalized": "money is like muck not good except it be spread",
+      "quoteSnippet": "Money is like muck, not good except it be spread.",
+      "date": "2027-01-01",
+      "createdAt": "2026-12-31T23:52:24.823Z"
     }
   ],
   "recent": [
@@ -1051,6 +1096,31 @@
       "date": "2026-12-31",
       "author": "Anton Chekhov",
       "quote": "It is well known that money, like vodka, plays peculiar tricks with a man."
+    },
+    {
+      "date": "2027-01-01",
+      "author": "Carl Sagan",
+      "quote": "Somewhere, something is incredible is waiting to be known."
+    },
+    {
+      "date": "2027-01-01",
+      "author": "Jiddu Krishnamurti",
+      "quote": "In understanding yourself you have understood all of humanity."
+    },
+    {
+      "date": "2027-01-01",
+      "author": "Martin Buber",
+      "quote": "All real living is meeting."
+    },
+    {
+      "date": "2027-01-01",
+      "author": "Swami Vivekananda",
+      "quote": "Be strong, my young friends; that is my advice to you. You will be nearer to Heaven through football than through the study of the Gita."
+    },
+    {
+      "date": "2027-01-01",
+      "author": "Francis Bacon",
+      "quote": "Money is like muck, not good except it be spread."
     }
   ]
 }
