@@ -719,6 +719,51 @@
       "quoteSnippet": "Money is like muck, not good except it be spread.",
       "date": "2027-01-01",
       "createdAt": "2026-12-31T23:52:24.823Z"
+    },
+    {
+      "hash": "ec408c342ec63cd986d13da638f3f803bf84752ecd6e7ad85e890380290d9ecb",
+      "author": "Confucius",
+      "authorNormalized": "confucius",
+      "quoteNormalized": "to go beyond is as wrong as to fall short",
+      "quoteSnippet": "To go beyond is as wrong as to fall short.",
+      "date": "2027-01-02",
+      "createdAt": "2027-01-02T00:03:14.678Z"
+    },
+    {
+      "hash": "858f59af22a8125b0d5df9757db49d7eba7fa0567eaee6bd187a48dd07d9e588",
+      "author": "B. R. Ambedkar",
+      "authorNormalized": "b r ambedkar",
+      "quoteNormalized": "life should be great rather than long",
+      "quoteSnippet": "Life should be great rather than long.",
+      "date": "2027-01-02",
+      "createdAt": "2027-01-02T00:03:20.943Z"
+    },
+    {
+      "hash": "ffaa995b01b4485d35ce6d5f18b1d743418394508b516f7e285175f36772dc47",
+      "author": "Pericles",
+      "authorNormalized": "pericles",
+      "quoteNormalized": "what you leave behind is not what is engraved in stone monuments but what is woven into the lives of others",
+      "quoteSnippet": "What you leave behind is not what is engraved in stone monuments, but what is woven into the lives of others.",
+      "date": "2027-01-02",
+      "createdAt": "2027-01-02T00:03:22.381Z"
+    },
+    {
+      "hash": "f31d474a4e8d49592c52093bc6ab467bcf95d48a3e6d0a716c5591d0b4c06cff",
+      "author": "Rabindranath Tagore",
+      "authorNormalized": "rabindranath tagore",
+      "quoteNormalized": "we live in the world when we love it",
+      "quoteSnippet": "We live in the world when we love it.",
+      "date": "2027-01-02",
+      "createdAt": "2027-01-02T00:03:23.878Z"
+    },
+    {
+      "hash": "3e3d975d170fd68d80e35c12aaf443e0558fc191939cc4df810dbe54adb841e7",
+      "author": "Cicero",
+      "authorNormalized": "cicero",
+      "quoteNormalized": "gratitude is not only the greatest of virtues but the parent of all the others",
+      "quoteSnippet": "Gratitude is not only the greatest of virtues, but the parent of all the others.",
+      "date": "2027-01-02",
+      "createdAt": "2027-01-02T00:03:24.983Z"
     }
   ],
   "recent": [
@@ -1121,6 +1166,31 @@
       "date": "2027-01-01",
       "author": "Francis Bacon",
       "quote": "Money is like muck, not good except it be spread."
+    },
+    {
+      "date": "2027-01-02",
+      "author": "Confucius",
+      "quote": "To go beyond is as wrong as to fall short."
+    },
+    {
+      "date": "2027-01-02",
+      "author": "B. R. Ambedkar",
+      "quote": "Life should be great rather than long."
+    },
+    {
+      "date": "2027-01-02",
+      "author": "Pericles",
+      "quote": "What you leave behind is not what is engraved in stone monuments, but what is woven into the lives of others."
+    },
+    {
+      "date": "2027-01-02",
+      "author": "Rabindranath Tagore",
+      "quote": "We live in the world when we love it."
+    },
+    {
+      "date": "2027-01-02",
+      "author": "Cicero",
+      "quote": "Gratitude is not only the greatest of virtues, but the parent of all the others."
     }
   ]
 }
